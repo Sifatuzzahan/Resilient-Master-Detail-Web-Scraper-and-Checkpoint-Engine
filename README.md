@@ -108,10 +108,11 @@ same ID, which is what makes de-duplication across resumed runs reliable.
 ## Screenshots
 Add your screenshots to the `screenshots/` folder:
 
-![First run](screenshots/01_first_run_interrupted.png)
+![First run (interrupted)](screenshots/01_first_run_interrupted.png)
 ![Resumed run](screenshots/02_resumed_run.png)
-![CSV](screenshots/03_csv.png)
-![JSON](screenshots/04_json.png)
+![Resumed run - final result](screenshots/03_resumed_run_final_result.png)
+![CSV output](screenshots/04_csv_file.png)
+![JSON output](screenshots/05_json.png)
 
 ## Ethics
 Only the permitted practice site `books.toscrape.com` is scraped, with polite jitter delays and
